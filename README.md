@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/ioprudente/ioprudente/raw/main/teclando.gif" width="100" alt="Digitando" />
+<img src="https://github.com/ioprudente/ioprudente/raw/main/teclando.gif" width="300" alt="Digitando" />
   
  
   <h1>Isabella Oliveira</h1>
